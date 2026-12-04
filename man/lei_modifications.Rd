@@ -13,7 +13,7 @@ lei_modifications(id, limit = 200L)
 \item{id}{(\code{character(1)})\cr
 The Legal Entity Identifier (LEI) to fetch the change history for.}
 
-\item{limit}{(\code{NULL} | \code{integer(1)})\cr
+\item{limit}{(\code{integer(1)} | \code{NULL})\cr
 Maximum number of records to return. Default \code{200L}. Use \code{NULL} to fetch all.}
 }
 \value{

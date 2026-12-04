@@ -20,39 +20,39 @@ lei_records(
 )
 }
 \arguments{
-\item{legal_name}{(\code{NULL} | \code{character(1)})\cr
+\item{legal_name}{(\code{character(1)} | \code{NULL})\cr
 Filter by legal name.}
 
-\item{fulltext}{(\code{NULL} | \code{character(1)})\cr
+\item{fulltext}{(\code{character(1)} | \code{NULL})\cr
 Full-text search query.}
 
-\item{country}{(\code{NULL} | \code{character(1)})\cr
+\item{country}{(\code{character(1)} | \code{NULL})\cr
 Filter by legal address country (ISO 3166-1 alpha-2 code), e.g. \code{"DE"}.}
 
-\item{jurisdiction}{(\code{NULL} | \code{character(1)})\cr
+\item{jurisdiction}{(\code{character(1)} | \code{NULL})\cr
 Filter by jurisdiction (ISO 3166-1 alpha-2 code), e.g. \code{"DE"}.}
 
-\item{registration_status}{(\code{NULL} | \code{character(1)})\cr
+\item{registration_status}{(\code{character(1)} | \code{NULL})\cr
 Filter by LEI registration status, e.g. \code{"ISSUED"} or \code{"LAPSED"}.}
 
-\item{entity_status}{(\code{NULL} | \code{character(1)})\cr
+\item{entity_status}{(\code{character(1)} | \code{NULL})\cr
 Filter by entity status, one of \code{"ACTIVE"} or \code{"INACTIVE"}.}
 
-\item{category}{(\code{NULL} | \code{character(1)})\cr
+\item{category}{(\code{character(1)} | \code{NULL})\cr
 Filter by entity category, e.g. \code{"FUND"}, \code{"BRANCH"}, or \code{"GENERAL"}.}
 
-\item{isin}{(\code{NULL} | \code{character(1)})\cr
+\item{isin}{(\code{character(1)} | \code{NULL})\cr
 Filter by ISIN.}
 
 \item{...}{Additional filter parameters passed to the GLEIF API.
 These are appended as query parameters, e.g.
 \code{"filter[entity.subCategory]" = "CENTRAL_GOVERNMENT"}.}
 
-\item{sort}{(\code{NULL} | \code{character(1)})\cr
+\item{sort}{(\code{character(1)} | \code{NULL})\cr
 Field to sort the results by, e.g. \code{"entity.legalName"}. Prefix with \code{"-"} for descending
 order, e.g. \code{"-registration.lastUpdateDate"}. Default \code{NULL} uses the API's default order.}
 
-\item{limit}{(\code{NULL} | \code{integer(1)})\cr
+\item{limit}{(\code{integer(1)} | \code{NULL})\cr
 Maximum number of records to return. Default \code{200L}. Use \code{NULL} to fetch all matching records.}
 
 \item{simplify}{(\code{logical(1)})\cr

@@ -14,7 +14,7 @@ The Legal Entity Identifier (LEI) to fetch the child relationships for.}
 The type of child relationships to fetch. One of \code{"direct"} or \code{"ultimate"}.
 Default is \code{"direct"}.}
 
-\item{limit}{(\code{NULL} | \code{integer(1)})\cr
+\item{limit}{(\code{integer(1)} | \code{NULL})\cr
 Maximum number of records to return. Default \code{200L}. Use \code{NULL} to fetch all.}
 }
 \value{

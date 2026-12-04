@@ -60,29 +60,29 @@ lei_record_by_id <- function(id, simplify = TRUE) {
 #' combined with logical AND, so each one you supply narrows the results further. To fetch a single
 #' record by its LEI, see [lei_record_by_id()].
 #'
-#' @param legal_name (`NULL` | `character(1)`)\cr
+#' @param legal_name (`character(1)` | `NULL`)\cr
 #'   Filter by legal name.
-#' @param fulltext (`NULL` | `character(1)`)\cr
+#' @param fulltext (`character(1)` | `NULL`)\cr
 #'   Full-text search query.
-#' @param country (`NULL` | `character(1)`)\cr
+#' @param country (`character(1)` | `NULL`)\cr
 #'   Filter by legal address country (ISO 3166-1 alpha-2 code), e.g. `"DE"`.
-#' @param jurisdiction (`NULL` | `character(1)`)\cr
+#' @param jurisdiction (`character(1)` | `NULL`)\cr
 #'   Filter by jurisdiction (ISO 3166-1 alpha-2 code), e.g. `"DE"`.
-#' @param registration_status (`NULL` | `character(1)`)\cr
+#' @param registration_status (`character(1)` | `NULL`)\cr
 #'   Filter by LEI registration status, e.g. `"ISSUED"` or `"LAPSED"`.
-#' @param entity_status (`NULL` | `character(1)`)\cr
+#' @param entity_status (`character(1)` | `NULL`)\cr
 #'   Filter by entity status, one of `"ACTIVE"` or `"INACTIVE"`.
-#' @param category (`NULL` | `character(1)`)\cr
+#' @param category (`character(1)` | `NULL`)\cr
 #'   Filter by entity category, e.g. `"FUND"`, `"BRANCH"`, or `"GENERAL"`.
-#' @param isin (`NULL` | `character(1)`)\cr
+#' @param isin (`character(1)` | `NULL`)\cr
 #'   Filter by ISIN.
 #' @param ... Additional filter parameters passed to the GLEIF API.
 #'   These are appended as query parameters, e.g.
 #'   `"filter[entity.subCategory]" = "CENTRAL_GOVERNMENT"`.
-#' @param sort (`NULL` | `character(1)`)\cr
+#' @param sort (`character(1)` | `NULL`)\cr
 #'   Field to sort the results by, e.g. `"entity.legalName"`. Prefix with `"-"` for descending
 #'   order, e.g. `"-registration.lastUpdateDate"`. Default `NULL` uses the API's default order.
-#' @param limit (`NULL` | `integer(1)`)\cr
+#' @param limit (`integer(1)` | `NULL`)\cr
 #'   Maximum number of records to return. Default `200L`. Use `NULL` to fetch all matching records.
 #' @param simplify (`logical(1)`)\cr
 #'   Should the output be simplified? Default `TRUE`.
@@ -511,7 +511,7 @@ lei_parent <- function(id, type = c("direct", "ultimate"), simplify = TRUE) {
 #'   The Legal Entity Identifier (LEI) to fetch the children for.
 #' @param type (`character(1)`)\cr
 #'   The type of children to fetch. One of `"direct"` or `"ultimate"`. Default is `"direct"`.
-#' @param limit (`NULL` | `integer(1)`)\cr
+#' @param limit (`integer(1)` | `NULL`)\cr
 #'   Maximum number of records to return. Default `200L`. Use `NULL` to fetch all.
 #' @param simplify (`logical(1)`)\cr
 #'   Should the output be simplified? Default `TRUE`.
@@ -605,7 +605,7 @@ lei_parent_relationship <- function(id, type = c("direct", "ultimate")) {
 #' @param type (`character(1)`)\cr
 #'   The type of child relationships to fetch. One of `"direct"` or `"ultimate"`.
 #'   Default is `"direct"`.
-#' @param limit (`NULL` | `integer(1)`)\cr
+#' @param limit (`integer(1)` | `NULL`)\cr
 #'   Maximum number of records to return. Default `200L`. Use `NULL` to fetch all.
 #' @returns A `data.frame()` with one row per relationship and the same columns as
 #'   [lei_parent_relationship()], where **start_node** is the child and **end_node** is `id`.
@@ -674,7 +674,7 @@ simplify_relationship <- function(attrs) {
 #'
 #' @param id (`character(1)`)\cr
 #'   The Legal Entity Identifier (LEI) to fetch ISINs for.
-#' @param limit (`NULL` | `integer(1)`)\cr
+#' @param limit (`integer(1)` | `NULL`)\cr
 #'   Maximum number of records to return. Default `200L`. Use `NULL` to fetch all.
 #' @returns A `data.frame()` with columns:
 #' - **lei**: The Legal Entity Identifier
@@ -704,7 +704,7 @@ lei_isins <- function(id, limit = 200L) {
 #'
 #' @param id (`character(1)`)\cr
 #'   The Legal Entity Identifier (LEI) to fetch the change history for.
-#' @param limit (`NULL` | `integer(1)`)\cr
+#' @param limit (`integer(1)` | `NULL`)\cr
 #'   Maximum number of records to return. Default `200L`. Use `NULL` to fetch all.
 #' @returns A `data.frame()` with columns:
 #' - **lei**: The Legal Entity Identifier
