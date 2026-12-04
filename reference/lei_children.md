@@ -23,7 +23,7 @@ lei_children(id, type = c("direct", "ultimate"), limit = 200L, simplify = TRUE)
 
 - limit:
 
-  (`NULL` \| `integer(1)`)  
+  (`integer(1)` \| `NULL`)  
   Maximum number of records to return. Default `200L`. Use `NULL` to
   fetch all.
 
@@ -76,19 +76,19 @@ head(lei_children("O2RNE8IBXP4R0TD8PU41", limit = 5))
 
 # get ultimate children
 head(lei_children("O2RNE8IBXP4R0TD8PU41", type = "ultimate", limit = 5))
-#>                    lei                               name
-#> 1 391200JA6V2BZOH3JO02             entity_legal_name_name
-#> 2 391200JA6V2BZOH3JO02         entity_legal_name_language
-#> 3 391200JA6V2BZOH3JO02      entity_legal_address_language
-#> 4 391200JA6V2BZOH3JO02 entity_legal_address_address_lines
-#> 5 391200JA6V2BZOH3JO02          entity_legal_address_city
-#> 6 391200JA6V2BZOH3JO02        entity_legal_address_region
-#>                            value
-#> 1 SG Frankfurt Beteiligungs GmbH
-#> 2                             de
-#> 3                             de
-#> 4      Neue Mainzer Straße 46-50
-#> 5                      Frankfurt
-#> 6                          DE-HE
+#>                    lei                                name
+#> 1 2549008D1BN1AP9Y9G05              entity_legal_name_name
+#> 2 2549008D1BN1AP9Y9G05          entity_legal_name_language
+#> 3 2549008D1BN1AP9Y9G05       entity_legal_address_language
+#> 4 2549008D1BN1AP9Y9G05 entity_legal_address_address_lines1
+#> 5 2549008D1BN1AP9Y9G05 entity_legal_address_address_lines2
+#> 6 2549008D1BN1AP9Y9G05 entity_legal_address_address_lines3
+#>                                       value
+#> 1 SG REINSURANCE INTERMEDIARY BROKERAGE LLC
+#> 2                                        en
+#> 3                                        en
+#> 4         C/O THE CORPORATION TRUST COMPANY
+#> 5                  CORPORATION TRUST CENTER
+#> 6                            1209 ORANGE ST
 # }
 ```

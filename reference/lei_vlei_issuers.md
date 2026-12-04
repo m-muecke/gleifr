@@ -40,15 +40,15 @@ head(lei_vlei_issuers())
 #> 1 3003006UVF25XTIMJ336   亚数信息科技（上海）有限公司        TrustAsia
 #> 2 300300CQ1FG1K4KM7075       中金金融认证中心有限公司             CFCA
 #> 3 353800460NTF5K7NU940           TOPPANエッジ株式会社 TOPPAN Edge Inc.
-#> 4 636700LQ8SMYXSBX5D74                    Global vLEI      Global vLEI
-#> 5 83680008RNIDW9LD8Z21 上海市数字证书认证中心有限公司            SHECA
-#> 6 836800VC81GMPMG59W77               Certizen Limited         Certizen
-#>                              website qualification_date
-#> 1         https://www.trustasia.com/         2026-10-12
-#> 2           https://www.cfca.com.cn/         2025-02-14
-#> 3       https://www.edge.toppan.com/         2025-09-05
-#> 4            https://globalvlei.com/         2025-05-26
-#> 5 https://static.sheca.com/vlei-web/         2025-10-15
-#> 6           https://www.certlei.com/         2025-03-20
+#> 4 5067007LB6847P585764       Veridian Attributions AG         Veridian
+#> 5 636700LQ8SMYXSBX5D74                    Global vLEI      Global vLEI
+#> 6 83680008RNIDW9LD8Z21 上海市数字证书认证中心有限公司            SHECA
+#>                                    website qualification_date
+#> 1               https://www.trustasia.com/         2026-10-12
+#> 2                 https://www.cfca.com.cn/         2025-02-14
+#> 3             https://www.edge.toppan.com/         2025-09-05
+#> 4 https://veridian.id/solutions/vlei-gleif         2026-11-19
+#> 5                  https://globalvlei.com/         2025-05-26
+#> 6       https://static.sheca.com/vlei-web/         2025-10-15
 # }
 ```

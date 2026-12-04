@@ -23,7 +23,7 @@ lei_modifications(id, limit = 200L)
 
 - limit:
 
-  (`NULL` \| `integer(1)`)  
+  (`integer(1)` \| `NULL`)  
   Maximum number of records to return. Default `200L`. Use `NULL` to
   fetch all.
 

@@ -35,8 +35,8 @@ for the accredited issuers.
 # \donttest{
 head(lei_registration_agents())
 #>                                  name                  lei           lei_issuer
-#> 1 CDS Securities Management Solutions                 <NA> EVK05KS7XY1DEII3R011
-#> 2               CUSIP Global Services                 <NA> EVK05KS7XY1DEII3R011
+#> 1 CDS Securities Management Solutions 00000000000000000000 EVK05KS7XY1DEII3R011
+#> 2               CUSIP Global Services 00000000000000000000 EVK05KS7XY1DEII3R011
 #> 3                   Merscorp Holdings 5493007B6TDWK865Q765 EVK05KS7XY1DEII3R011
 #> 4                             NordLEI 549300O897ZC5H7CY412 EVK05KS7XY1DEII3R011
 #> 5                             NordLEI 549300O897ZC5H7CY412 EVK05KS7XY1DEII3R011

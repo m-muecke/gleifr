@@ -29,43 +29,43 @@ lei_records(
 
 - legal_name:
 
-  (`NULL` \| `character(1)`)  
+  (`character(1)` \| `NULL`)  
   Filter by legal name.
 
 - fulltext:
 
-  (`NULL` \| `character(1)`)  
+  (`character(1)` \| `NULL`)  
   Full-text search query.
 
 - country:
 
-  (`NULL` \| `character(1)`)  
+  (`character(1)` \| `NULL`)  
   Filter by legal address country (ISO 3166-1 alpha-2 code), e.g.
   `"DE"`.
 
 - jurisdiction:
 
-  (`NULL` \| `character(1)`)  
+  (`character(1)` \| `NULL`)  
   Filter by jurisdiction (ISO 3166-1 alpha-2 code), e.g. `"DE"`.
 
 - registration_status:
 
-  (`NULL` \| `character(1)`)  
+  (`character(1)` \| `NULL`)  
   Filter by LEI registration status, e.g. `"ISSUED"` or `"LAPSED"`.
 
 - entity_status:
 
-  (`NULL` \| `character(1)`)  
+  (`character(1)` \| `NULL`)  
   Filter by entity status, one of `"ACTIVE"` or `"INACTIVE"`.
 
 - category:
 
-  (`NULL` \| `character(1)`)  
+  (`character(1)` \| `NULL`)  
   Filter by entity category, e.g. `"FUND"`, `"BRANCH"`, or `"GENERAL"`.
 
 - isin:
 
-  (`NULL` \| `character(1)`)  
+  (`character(1)` \| `NULL`)  
   Filter by ISIN.
 
 - ...:
@@ -76,14 +76,14 @@ lei_records(
 
 - sort:
 
-  (`NULL` \| `character(1)`)  
+  (`character(1)` \| `NULL`)  
   Field to sort the results by, e.g. `"entity.legalName"`. Prefix with
   `"-"` for descending order, e.g. `"-registration.lastUpdateDate"`.
   Default `NULL` uses the API's default order.
 
 - limit:
 
-  (`NULL` \| `integer(1)`)  
+  (`integer(1)` \| `NULL`)  
   Maximum number of records to return. Default `200L`. Use `NULL` to
   fetch all matching records.
 
@@ -132,7 +132,7 @@ head(lei_records(legal_name = "Deutsche Bank", limit = 5))
 #> 3                                                                    en
 #> 4                                                          HANDELSWEG 2
 #> 5                                                                 ZEIST
-#> 6                                                                 NL-ZH
+#> 6                                                                 NL-UT
 
 # filter by country and registration status
 head(lei_records(country = "DE", registration_status = "ISSUED", limit = 5))
@@ -153,19 +153,12 @@ head(lei_records(country = "DE", registration_status = "ISSUED", limit = 5))
 
 # most recently updated records first
 head(lei_records(country = "DE", sort = "-registration.lastUpdateDate", limit = 5))
-#>                    lei                               name
-#> 1 9676000UVOJJG74WJU55             entity_legal_name_name
-#> 2 9676000UVOJJG74WJU55         entity_legal_name_language
-#> 3 9676000UVOJJG74WJU55      entity_legal_address_language
-#> 4 9676000UVOJJG74WJU55 entity_legal_address_address_lines
-#> 5 9676000UVOJJG74WJU55          entity_legal_address_city
-#> 6 9676000UVOJJG74WJU55        entity_legal_address_region
-#>                               value
-#> 1 Schmidt Produktions GmbH & Co. KG
-#> 2                                de
-#> 3                                de
-#> 4                    Töllen Linde 3
-#> 5                          Delbrück
-#> 6                             DE-NW
+#>                    lei                               name          value
+#> 1 984500E99L4D1E99E483             entity_legal_name_name Studio 28 GmbH
+#> 2 984500E99L4D1E99E483         entity_legal_name_language             de
+#> 3 984500E99L4D1E99E483      entity_legal_address_language             de
+#> 4 984500E99L4D1E99E483 entity_legal_address_address_lines Schulstr. 12 B
+#> 5 984500E99L4D1E99E483          entity_legal_address_city    Hoyerswerda
+#> 6 984500E99L4D1E99E483        entity_legal_address_region          DE-SN
 # }
 ```
