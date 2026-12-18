@@ -185,13 +185,20 @@ Should the output be simplified? Default <code>TRUE</code>.</p></dd>
 <span class="r-in"><span></span></span>
 <span class="r-in"><span><span class="co"># most recently updated records first</span></span></span>
 <span class="r-in"><span><span class="fu"><a href="https://rdrr.io/r/utils/head.html" class="external-link">head</a></span><span class="op">(</span><span class="fu">lei_records</span><span class="op">(</span>country <span class="op">=</span> <span class="st">"DE"</span>, sort <span class="op">=</span> <span class="st">"-registration.lastUpdateDate"</span>, limit <span class="op">=</span> <span class="fl">5</span><span class="op">)</span><span class="op">)</span></span></span>
-<span class="r-out co"><span class="r-pr">#&gt;</span>                    lei                               name          value</span>
-<span class="r-out co"><span class="r-pr">#&gt;</span> 1 984500E99L4D1E99E483             entity_legal_name_name Studio 28 GmbH</span>
-<span class="r-out co"><span class="r-pr">#&gt;</span> 2 984500E99L4D1E99E483         entity_legal_name_language             de</span>
-<span class="r-out co"><span class="r-pr">#&gt;</span> 3 984500E99L4D1E99E483      entity_legal_address_language             de</span>
-<span class="r-out co"><span class="r-pr">#&gt;</span> 4 984500E99L4D1E99E483 entity_legal_address_address_lines Schulstr. 12 B</span>
-<span class="r-out co"><span class="r-pr">#&gt;</span> 5 984500E99L4D1E99E483          entity_legal_address_city    Hoyerswerda</span>
-<span class="r-out co"><span class="r-pr">#&gt;</span> 6 984500E99L4D1E99E483        entity_legal_address_region          DE-SN</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span>                    lei                                       name</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> 1 5299000SJMM7P5LQY660                     entity_legal_name_name</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> 2 5299000SJMM7P5LQY660                 entity_legal_name_language</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> 3 5299000SJMM7P5LQY660     entity_transliterated_other_names_name</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> 4 5299000SJMM7P5LQY660 entity_transliterated_other_names_language</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> 5 5299000SJMM7P5LQY660     entity_transliterated_other_names_type</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> 6 5299000SJMM7P5LQY660              entity_legal_address_language</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span>                                                   value</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> 1 Harzwasserwerke Gesellschaft mit beschränkter Haftung</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> 2                                                    de</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> 3 Harzwasserwerke Gesellschaft mit beschrankter Haftung</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> 4                                                    de</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> 5                  AUTO_ASCII_TRANSLITERATED_LEGAL_NAME</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> 6                                                    de</span>
 <span class="r-in"><span><span class="co"># }</span></span></span>
 </code></pre></div>
     </div>

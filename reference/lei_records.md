@@ -153,12 +153,19 @@ head(lei_records(country = "DE", registration_status = "ISSUED", limit = 5))
 
 # most recently updated records first
 head(lei_records(country = "DE", sort = "-registration.lastUpdateDate", limit = 5))
-#>                    lei                               name          value
-#> 1 984500E99L4D1E99E483             entity_legal_name_name Studio 28 GmbH
-#> 2 984500E99L4D1E99E483         entity_legal_name_language             de
-#> 3 984500E99L4D1E99E483      entity_legal_address_language             de
-#> 4 984500E99L4D1E99E483 entity_legal_address_address_lines Schulstr. 12 B
-#> 5 984500E99L4D1E99E483          entity_legal_address_city    Hoyerswerda
-#> 6 984500E99L4D1E99E483        entity_legal_address_region          DE-SN
+#>                    lei                                       name
+#> 1 5299000SJMM7P5LQY660                     entity_legal_name_name
+#> 2 5299000SJMM7P5LQY660                 entity_legal_name_language
+#> 3 5299000SJMM7P5LQY660     entity_transliterated_other_names_name
+#> 4 5299000SJMM7P5LQY660 entity_transliterated_other_names_language
+#> 5 5299000SJMM7P5LQY660     entity_transliterated_other_names_type
+#> 6 5299000SJMM7P5LQY660              entity_legal_address_language
+#>                                                   value
+#> 1 Harzwasserwerke Gesellschaft mit beschränkter Haftung
+#> 2                                                    de
+#> 3 Harzwasserwerke Gesellschaft mit beschrankter Haftung
+#> 4                                                    de
+#> 5                  AUTO_ASCII_TRANSLITERATED_LEGAL_NAME
+#> 6                                                    de
 # }
 ```
