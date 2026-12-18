@@ -5,11 +5,11 @@
 
 <!-- badges: start -->
 
-[![R-CMD-check](https://github.com/m-muecke/gleifr/actions/workflows/R-CMD-check.yaml/badge.svg)](https://github.com/m-muecke/gleifr/actions/workflows/R-CMD-check.yaml)
 [![CRAN
 status](https://www.r-pkg.org/badges/version/gleifr)](https://CRAN.R-project.org/package=gleifr)
 [![R-universe
 version](https://m-muecke.r-universe.dev/gleifr/badges/version)](https://m-muecke.r-universe.dev/gleifr)
+[![R-CMD-check](https://github.com/m-muecke/gleifr/actions/workflows/R-CMD-check.yaml/badge.svg)](https://github.com/m-muecke/gleifr/actions/workflows/R-CMD-check.yaml)
 <!-- badges: end -->
 
 gleifr is a minimal R client for the [GLEIF](https://www.gleif.org) API.
